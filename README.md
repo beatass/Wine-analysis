@@ -20,7 +20,7 @@ The **box and violin plots** analysis of **'quality' target variable** showed th
 
 I have also applied different **ML models** to make a predictions of wine quality and results showed that **the best prediction** is given by **Random Forest model** with accuracy score equal to **87 %** while **the poorest one** is given by **Naive Bayes model** with the accuracy score equal to **80 %**. 
 
-Model | Accuracy
+Model | Accuracy 
 ------------ | ------------- 
 Random Forest | 0.87
 Logistic Regression | 0.83
@@ -35,7 +35,7 @@ The **box plots** analysis showed many outliers for a quite few variables. To re
 
 I have applied **ML models** to make a predictions of wine quality and my results showed that **the best prediction** is given by **Random Forest model** with the accuracy score equal to **86 %** while the **poorest one** is given by **Naive Bayes model** with the accuracy score equal to **66 %**. I have also used a **GridSearch** to find **the best hyperparameters of Random Forest model** and to check if that result can be improved. By virtue the **GridSearch method I did not manage to improve the result** since I got a slightly worse one, with the accuracy score equal to **83%**. 
 
-Model | Accuracy
+Model | Accuracy 
 ------------ | ------------- 
 Random Forest | **0.86**
 KNN | **0.79**
@@ -85,5 +85,5 @@ And output variable (based on sensory data):
 
 ## Additional information
 
-The dataset contains no missing atribute values with **1599** instances of **red wine** and **4898 of white wine**. Several of the attributes may be correlated so it makes sense to apply some sort of feature selection.  
+The dataset contains no missing atribute values with **1599** instances of **red wine** and **4898 of white wine**. Several of the attributes may be correlated so it makes sense to apply some sort of feature selection.   
 
